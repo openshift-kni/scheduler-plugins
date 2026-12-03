@@ -1,4 +1,4 @@
-FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.21-rhel9@sha256:1fbd22a7bac8c8c29f28b993d934a9a33d38eb91438bf2f15812ea5a608d6951 as builder
+FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.21-rhel9@sha256:7c1104cdc486e18a63ae1224c154e2b06e16844e0f9c96fada872d63a4300c42 as builder
 
 ARG COMMIT_SHA
 ARG OCP_MAJOR_VERSION=4
