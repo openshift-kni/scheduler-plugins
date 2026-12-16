@@ -3,7 +3,7 @@ FROM registry.redhat.io/openshift/golang-builder:golang-builder-v1.26-rhel9@sha2
 
 ARG COMMIT_SHA
 ARG OCP_MAJOR_VERSION=5
-ARG OCP_MINOR_VERSION=1
+ARG OCP_MINOR_VERSION=2
 
 WORKDIR /app
 
@@ -28,5 +28,5 @@ LABEL com.redhat.component="noderesourcetopology-scheduler-container" \
       io.openshift.maintainer.component="Node Resource Topology aware Scheduler" \
       io.openshift.maintainer.product="OpenShift Container Platform" \
       io.k8s.description="Node Resource Topology aware Scheduler" \
-      cpe="cpe:/a:redhat:openshift:5.1::el9" \
+      cpe="cpe:/a:redhat:openshift:5.2::el9" \
       url="https://github.com/openshift-kni/scheduler-plugins"
