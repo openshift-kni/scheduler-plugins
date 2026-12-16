@@ -11,7 +11,7 @@ COPY . .
 
 RUN GOFIPS140=v1.26.0 GOEXPERIMENT=strictfipsruntime GOOS=linux CGO_ENABLED=0 go build -ldflags "-X k8s.io/component-base/version.gitMajor=${OCP_MAJOR_VERSION} -X k8s.io/component-base/version.gitMinor=${OCP_MINOR_VERSION} -X k8s.io/component-base/version.gitCommit=${COMMIT_SHA}  -w" -tags strictfipsruntime,no_openssl -o bin/noderesourcetopology-plugin cmd/noderesourcetopology-plugin/main.go
 
-FROM registry.redhat.io/ubi9/ubi-minimal-pqc@sha256:5aa843d15ba1cb9b3107c26261616a6491d5f8b492b16f359bb274a78d96b514
+FROM registry.redhat.io/ubi9/ubi-minimal-pqc@sha256:555aa731fa853de8f46b4e34c4e7129d6a4b8753be04b61102f4ab6775114017
 
 COPY --from=builder /app/bin/noderesourcetopology-plugin /bin/kube-scheduler
 WORKDIR /bin
