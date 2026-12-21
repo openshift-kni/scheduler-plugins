@@ -97,6 +97,8 @@ var (
 
 	defaultPreemptionMode = PreemptionDisabled
 
+	defaultMissingTopologyDataPolicy = TopologyDataPolicyAllow
+
 	// Defaults for NetworkOverhead
 	// DefaultWeightsName contains the default costs to be used by networkAware plugins
 	DefaultWeightsName = "UserDefined"
@@ -104,7 +106,7 @@ var (
 	DefaultNetworkTopologyName = "nt-default"
 
 	// Defaults for SySched
-	// DefaultSySchedProfileNamespace is the namesapce of the default syscall profile CR for SySched plugin
+	// DefaultSySchedProfileNamespace is the namespace of the default syscall profile CR for SySched plugin
 	DefaultSySchedProfileNamespace = "default"
 	// DefaultSySchedProfileName is the name of the default syscall profile CR for SySched plugin
 	DefaultSySchedProfileName = "all-syscalls"
@@ -223,6 +225,10 @@ func SetDefaults_NodeResourceTopologyMatchArgs(obj *NodeResourceTopologyMatchArg
 
 	if obj.PreemptionMode == nil {
 		obj.PreemptionMode = &defaultPreemptionMode
+	}
+
+	if obj.MissingTopologyDataPolicy == nil {
+		obj.MissingTopologyDataPolicy = &defaultMissingTopologyDataPolicy
 	}
 }
 
