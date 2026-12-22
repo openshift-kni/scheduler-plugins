@@ -6,7 +6,7 @@ COPY . .
 
 RUN GOOS=linux CGO_ENABLED=0 go build -o bin/noderesourcetopology-plugin cmd/noderesourcetopology-plugin/main.go
 
-FROM registry.redhat.io/ubi8/ubi-minimal:latest@sha256:8d04d4dcb04760bead4e05f9095c47caa3e671ca0869a14b1eda0748ffc6928e
+FROM registry.redhat.io/ubi8/ubi-minimal:latest@sha256:651089caac3d99f9ee271c8b5ca0e882c7559f62befa0c492a4fba2416d5b55d
 
 COPY --from=builder /app/bin/noderesourcetopology-plugin /bin/kube-scheduler
 WORKDIR /bin
