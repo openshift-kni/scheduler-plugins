@@ -2,6 +2,7 @@
 
 | Resync Date | Merge With Upstream Tag/Commit                                                                       | Author      |
 |-------------|------------------------------------------------------------------------------------------------------|-------------|
+| 2026.12.21  | https://github.com/kubernetes-sigs/scheduler-plugins/commit/5753fba64fe891b9bcf5be3939f55de9f4c95611 | titzhak     |
 | 2026.09.21  | https://github.com/kubernetes-sigs/scheduler-plugins/commit/6df8d8e4ae5f53d8c20e57e703d7f0a6340baddd | shajmakh    |
 | 2026.09.16  | https://github.com/kubernetes-sigs/scheduler-plugins/commit/015442564df82a1625a118e055e5b8e39b295889 | shajmakh    |
 | 2026.08.24  | https://github.com/kubernetes-sigs/scheduler-plugins/commit/fabd82678aa59472736aa4c1038f3ff0ff139214 | ffromani    |
